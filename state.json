@@ -262,5 +262,47 @@
     "location": "Galerie SANAA, Utrecht",
     "url": "https://www.galeriesanaa.nl/",
     "description": "Groepstentoonstelling met afstudeerwerk van HKU-studenten, te zien van 12 tot en met 29 november 2026."
+  },
+  {
+    "title": "Prix de Rome Architectuur 2026",
+    "location": "Nieuwe Instituut, Rotterdam",
+    "url": "https://www.museum.nl/nl/nieuwe-instituut/tentoonstelling/prix-de-rome-architectuur-2026",
+    "description": "Tentoonstelling met werk van de vier genomineerden voor de Prix de Rome Architectuur 2026, die reageren op het thema Terminal Velocity."
+  },
+  {
+    "title": "Worldglimpsing. Rollenspel en het ontwerp van alternatieve werelden",
+    "location": "Nieuwe Instituut, Rotterdam",
+    "url": "https://www.museum.nl/nl/nieuwe-instituut/tentoonstelling/opening-worldglimpsing-en-prix-de-rome-architectuur-2026",
+    "description": "Tentoonstelling over de magie van rollenspel, spelen als hedendaagse ontwerppraktijk en het cre\u00ebren van alternatieve versies van jezelf en de wereld van morgen."
+  },
+  {
+    "title": "11 Verhalen over Architectuur",
+    "location": "OMI - Stories about Architecture, Rotterdam",
+    "url": "https://oazis.app/en/event/11-verhalen-over-architectuur-rotterdam-2026-12-10",
+    "description": "OMI viert zijn elfjarig bestaan met elf eigenzinnige verhalen over het veranderende Rotterdam, van het Land van Hoboken tot de toekomst van de Esch."
+  },
+  {
+    "title": "The Salon 2026",
+    "location": "Arti et Amicitiae, Amsterdam",
+    "url": "https://www.yourlittleblackbook.me/en/museumagenda-nieuwe-tentoonstellingen-amsterdam/",
+    "description": "Jaarlijkse groepstentoonstelling van kunstenaarsvereniging Arti et Amicitiae in hun historische pand aan het Rokin."
+  },
+  {
+    "title": "GO GO GALLERY SHOW \u2013 Saar Scheerlings",
+    "location": "Galerie Fleur en Wouter, Amsterdam",
+    "url": "https://kunstmeisjes.substack.com/p/km-nieuwsbrief-19-december-2026",
+    "description": "Galerietentoonstelling met werk van Saar Scheerlings, nog te zien tot en met 20 december 2026."
+  },
+  {
+    "title": "DEATH & MONEY",
+    "location": "Brutus, Rotterdam",
+    "url": "https://www.uitzinnig.nl/tentoonstellingsagenda.aspx?page=7",
+    "description": "Grote solotentoonstelling van de Spaanse kunstenaar bij galerie Brutus in Rotterdam."
+  },
+  {
+    "title": "Pop-up Little Art Market",
+    "location": "Galerie Iroha, Dordrecht",
+    "url": "https://www.galerie-iroha.nl/exhibitions/upcoming-exhibitions/",
+    "description": "Eerste pop-up kunstmarkt van Galerie Iroha met keramische werken van onder meer Mirjam Veldhuis en Nathalie Sonnet en schilderijen van Mamiko Nagatomo."
   }
 ]
